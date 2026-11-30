@@ -21,3 +21,28 @@ cargo fmt --check
 - Docs live in the GitHub Wiki; keep `docs/` minimal staging content.
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Current Working & Connection Status
+
+**Status**: Stable and operational
+**Purpose**: Pacman package file lookup speedup service for fast file-to-package mapping
+**Interconnects with**:
+- SigmaOS-pacman (package metadata queries)
+- SigmaOS-pacsearch (reverse dependency lookup)
+- SigmaOS-reflector (mirror database integration)
+- SigmaOS-pkgfile (primary pkgfile interface)
+
+## AI Agent Rules for Future Development
+
+1. **Architecture**: Maintain file-to-package index with pattern search support
+2. **Testing**: Add integration tests with real Arch package file databases
+3. **Performance**: Optimize for large file databases (1M+ files)
+4. **Security**: Validate file paths to prevent directory traversal attacks
+5. **Interconnectivity**: Integrate with SigmaOS-pacman for automatic cache updates
+
+## Inspiration from Open Source Components
+
+Architecture inspired by:
+- Arch Linux pkgfile (file-to-package mapping)
+- Debian dlocate (fast file lookups)
+- Fedora rpm -qf (file package queries)
