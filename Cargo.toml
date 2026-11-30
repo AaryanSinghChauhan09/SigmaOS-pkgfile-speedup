@@ -1,0 +1,21 @@
+[package]
+name = "sigmaos_pkgfile_speedup"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS pkgfile-speedup component - pacman package file lookup speedup service"
+
+[lib]
+name = "sigmaos_pkgfile_speedup"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-pkgfile-speedup"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+
+[dev-dependencies]

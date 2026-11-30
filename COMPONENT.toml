@@ -1,0 +1,9 @@
+[component]
+name = "pkgfile-speedup"
+version = "0.1.0"
+description = "SigmaOS pkgfile-speedup component - pacman package file lookup speedup service"
+license = "GPL-3.0-or-later"
+category = "Packaging"
+keywords = ["pkgfile", "pacman", "package", "file", "lookup", "speedup", "arch"]
+homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup.git"
