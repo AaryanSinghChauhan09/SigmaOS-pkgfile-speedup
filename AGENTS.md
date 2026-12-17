@@ -46,3 +46,7 @@ Architecture inspired by:
 - Arch Linux pkgfile (file-to-package mapping)
 - Debian dlocate (fast file lookups)
 - Fedora rpm -qf (file package queries)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pkgfile-speedup-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
