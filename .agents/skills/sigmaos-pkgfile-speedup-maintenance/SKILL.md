@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pkgfile-speedup-maintenance
-description: Maintain SigmaOS-pkgfile-speedup (system): SigmaOS pkgfile-speedup component - pacman package file lookup speedup service
+description: "Maintain SigmaOS-pkgfile-speedup (system): SigmaOS pkgfile-speedup component - pacman package file lookup speedup service"
 ---
 
 # SigmaOS-pkgfile-speedup Maintenance & Parity Skill
