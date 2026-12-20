@@ -1,6 +1,6 @@
 # SigmaOS-pkgfile-speedup
 
-SigmaOS pkgfile-speedup component - pacman package file lookup speedup service
+SigmaOS pkgfile-speedup - pacman package file lookup speedup service.
 
 ## Overview
 
