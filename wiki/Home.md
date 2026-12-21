@@ -4,7 +4,7 @@ SigmaOS pkgfile-speedup - pacman package file lookup speedup service.
 
 ## Overview
 
-`SigmaOS-pkgfile-speedup` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pkgfile-speedup` — SigmaOS pkgfile-speedup - pacman package file lookup speedup service. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
