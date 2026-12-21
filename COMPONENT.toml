@@ -7,3 +7,6 @@ category = "Packaging"
 keywords = ["pkgfile", "pacman", "package", "file", "lookup", "speedup", "arch"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup.git"
+
+[maturity]
+status = "implemented"
