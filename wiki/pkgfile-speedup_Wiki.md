@@ -6,7 +6,7 @@ SigmaOS pkgfile-speedup component - pacman package file lookup speedup service
 
 SigmaOS-pkgfile-speedup is a SigmaOS component. **Category:** Packaging
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-pkgfile-speedup`
 
 **Depends on:** (none)
 

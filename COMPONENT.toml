@@ -8,5 +8,9 @@ keywords = ["pkgfile", "pacman", "package", "file", "lookup", "speedup", "arch"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup.git"
 
+[contract]
+provides = ["sigmaos-pkgfile-speedup"]
+depends_on = []
+
 [maturity]
 status = "implemented"
