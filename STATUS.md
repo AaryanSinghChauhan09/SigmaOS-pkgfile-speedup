@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS pkgfile-speedup component - pacman package file lookup speedup service
+- **Description:** SigmaOS pkgfile-speedup - pacman package file lookup speedup service
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `pkgfile-speedup` · Version `0.1.0` · Kind `-pkgfile-speedup` · Category `Packaging`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
