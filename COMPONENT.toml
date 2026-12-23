@@ -1,5 +1,5 @@
 [component]
-name = "pkgfile-speedup"
+name = "SigmaOS-pkgfile-speedup"
 version = "0.1.0"
 description = "SigmaOS pkgfile-speedup - pacman package file lookup speedup service"
 license = "GPL-3.0-or-later"
