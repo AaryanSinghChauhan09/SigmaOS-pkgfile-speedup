@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-pkgfile-speedup
-- **Description:** SigmaOS pkgfile-speedup - pacman package file lookup speedup service
+- **Description:** Pkgfile-speedup - pacman package file lookup speedup service
 - **Implementation:** Rust — 2 source file(s), ~355 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): align category field with registry taxonomy (2026-12-23)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 
